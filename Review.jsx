@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react';
 import { Check, X, RotateCcw, MessageSquare, Plus, Inbox, Users, CheckSquare, Square, Trash2 } from 'lucide-react';
-import { useStore, subsForCreator, campaignById, myCampaigns } from '../../store/store';
-import { VerificationReport, VerifyBadge, StageBadge } from '../../components/Clips';
-import { TierBadge } from '../clipper/Leaderboard';
+import { useStore, subsForCreator, campaignById, myCampaigns } from './store';
+import { VerificationReport, VerifyBadge, StageBadge } from './Clips';
+import { TierBadge } from './Leaderboard';
 import { clipperOf } from './Overview';
-import { Avatar, Button, Empty, PageHead, Segmented, cx } from '../../components/ui';
-import { fmtDate, ago, compact } from '../../lib/format';
+import { Avatar, Button, Empty, PageHead, Segmented, cx } from './ui';
+import { fmtDate, ago, compact } from './format';
 
 function specChecklist(c, v) {
   const r = Object.fromEntries(v.checks.map((x) => [x.key, x.result]));

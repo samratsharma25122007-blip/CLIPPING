@@ -3,11 +3,11 @@
  * (see README → "Connecting a backend"). State persists in localStorage.
  */
 import { createContext, useContext, useEffect, useMemo, useReducer, useRef, useState } from 'react';
-import { seedCampaigns, seedSubmissions, seedWallets, seedNotifications, CLIPPERS } from '../data/seed';
-import { PLATFORM } from '../config/platform';
-import { fundingBreakdown, closureSettlement, earningsFor, capEarning, remainingBudget } from '../lib/economics';
-import { uid, inr, num, DAY } from '../lib/format';
-import { thumb } from '../lib/art';
+import { seedCampaigns, seedSubmissions, seedWallets, seedNotifications, CLIPPERS } from './seed';
+import { PLATFORM } from './platform';
+import { fundingBreakdown, closureSettlement, earningsFor, capEarning, remainingBudget } from './economics';
+import { uid, inr, num, DAY } from './format';
+import { thumb } from './art';
 
 const KEY = 'reelay-demo-v1';
 

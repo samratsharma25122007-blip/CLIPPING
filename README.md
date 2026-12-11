@@ -40,6 +40,8 @@ Shortcuts for presenting: "Fill with sample data" in the wizard, "Add sample foo
 
 ## Project structure
 
+> This copy keeps every source file in the repo root (flat layout) so it can be uploaded with GitHub's web uploader. The folder names below describe the logical grouping.
+
 ```
 src/
   config/platform.js    ← business rules: min CPM, fee rate, fee mode, withdrawal fee, tiers, lists

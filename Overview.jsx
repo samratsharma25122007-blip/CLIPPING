@@ -1,11 +1,11 @@
 import { PlusCircle, IndianRupee, Eye, Film, FolderOpen, Inbox, Wallet, ArrowRight, ChevronRight } from 'lucide-react';
-import { useStore, myCampaigns, subsForCreator, campaignById } from '../../store/store';
-import { CampaignStatus } from '../../components/CampaignCard';
-import { StageBadge, VerifyBadge } from '../../components/Clips';
-import { CLIPPERS } from '../../data/seed';
-import { Avatar, Button, PageHead, Progress, Stat, Empty } from '../../components/ui';
-import { inr, compact, ago, pct } from '../../lib/format';
-import { remainingBudget } from '../../lib/economics';
+import { useStore, myCampaigns, subsForCreator, campaignById } from './store';
+import { CampaignStatus } from './CampaignCard';
+import { StageBadge, VerifyBadge } from './Clips';
+import { CLIPPERS } from './seed';
+import { Avatar, Button, PageHead, Progress, Stat, Empty } from './ui';
+import { inr, compact, ago, pct } from './format';
+import { remainingBudget } from './economics';
 
 export const verifiedViewsOf = (c) => (c.spent / c.cpm) * 1000;
 export const publishedCount = (s, c) => (c.clipsBase || 0) + s.submissions.filter((x) => x.campaignId === c.id && ['published', 'verification_pending', 'verified'].includes(x.publish)).length;

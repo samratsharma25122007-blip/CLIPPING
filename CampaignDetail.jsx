@@ -1,13 +1,13 @@
 import { useState } from 'react';
 import { ArrowLeft, Download, Check, Clock, Eye, Users, Pause, Play, Square, Pencil, Upload, Folder, Link2, Lock, Ban, Type, Hash, Film, Image as ImageIcon, FileText, Loader2, IndianRupee, Inbox } from 'lucide-react';
-import { useStore, campaignById, eligibility } from '../../store/store';
-import { creatorOf, CampaignStatus } from '../../components/CampaignCard';
-import { Avatar, Badge, Button, Empty, Modal, Platforms, Progress, SimNote, Segmented, cx } from '../../components/ui';
-import { UploadClipModal, StageBadge } from '../../components/Clips';
-import { JoinModal } from '../clipper/Marketplace';
-import { inr, compact, daysLeft, fmtDate, pct, num } from '../../lib/format';
-import { remainingBudget, closureSettlement } from '../../lib/economics';
-import { PLATFORM } from '../../config/platform';
+import { useStore, campaignById, eligibility } from './store';
+import { creatorOf, CampaignStatus } from './CampaignCard';
+import { Avatar, Badge, Button, Empty, Modal, Platforms, Progress, SimNote, Segmented, cx } from './ui';
+import { UploadClipModal, StageBadge } from './Clips';
+import { JoinModal } from './Marketplace';
+import { inr, compact, daysLeft, fmtDate, pct, num } from './format';
+import { remainingBudget, closureSettlement } from './economics';
+import { PLATFORM } from './platform';
 
 const Row = ({ k, v }) => v ? <div className="flex gap-4 py-2 border-b border-line/60 last:border-0 text-sm"><span className="w-40 shrink-0 text-muted">{k}</span><span className="min-w-0 break-words">{v}</span></div> : null;
 

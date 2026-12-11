@@ -1,12 +1,12 @@
 import { useState } from 'react';
 import { ArrowRight, Upload, Scissors, ShieldCheck, Wallet, Target, Gauge, Users, Rocket, Clapperboard, IndianRupee, Crown, ChevronDown, Eye, Megaphone, Menu, X, BadgeCheck } from 'lucide-react';
-import { useStore } from '../store/store';
-import { Logo } from '../components/Layout';
-import { CampaignCard } from '../components/CampaignCard';
-import { Avatar, Button, cx, PlatformIcon } from '../components/ui';
-import { avatar } from '../lib/art';
-import { inr } from '../lib/format';
-import { CREATORS } from '../data/seed';
+import { useStore } from './store';
+import { Logo } from './Layout';
+import { CampaignCard } from './CampaignCard';
+import { Avatar, Button, cx, PlatformIcon } from './ui';
+import { avatar } from './art';
+import { inr } from './format';
+import { CREATORS } from './seed';
 
 const STEPS = [
   [Rocket, 'Creator launches a campaign', 'Upload footage, set editing rules, pick a CPM and fund a budget.'],

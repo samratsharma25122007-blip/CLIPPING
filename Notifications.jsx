@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { Bell, CheckCircle2, AlertTriangle, PieChart, Flag, BadgeCheck, Wallet, Crown, Megaphone, Inbox, XCircle } from 'lucide-react';
-import { useStore } from '../../store/store';
-import { Button, Empty, PageHead, Segmented, cx } from '../../components/ui';
-import { ago } from '../../lib/format';
+import { useStore } from './store';
+import { Button, Empty, PageHead, Segmented, cx } from './ui';
+import { ago } from './format';
 
 const ICON = { approved: [CheckCircle2, 'text-emerald-300 bg-emerald-500/10'], revision: [AlertTriangle, 'text-amber-300 bg-amber-500/10'], rejected: [XCircle, 'text-red-300 bg-red-500/10'], budget: [PieChart, 'text-sky bg-accent/10'], ended: [Flag, 'text-muted bg-white/5'], verified: [BadgeCheck, 'text-sky bg-accent/10'], payout: [Wallet, 'text-emerald-300 bg-emerald-500/10'], premium: [Crown, 'text-amber-300 bg-amber-500/10'], campaign: [Megaphone, 'text-sky bg-accent/10'], submission: [Inbox, 'text-sky bg-accent/10'], paid: [CheckCircle2, 'text-emerald-300 bg-emerald-500/10'] };
 

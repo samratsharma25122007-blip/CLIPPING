@@ -1,6 +1,6 @@
 import { Crown, BadgeCheck, Sprout, Check, Lock, Sparkles } from 'lucide-react';
-import { useStore } from '../../store/store';
-import { Button, PageHead, Progress, SimNote, cx } from '../../components/ui';
+import { useStore } from './store';
+import { Button, PageHead, Progress, SimNote, cx } from './ui';
 
 const TIERS = [
   ['beginner', 'Beginner', Sprout, 'Everyone starts here.', ['New users', 'Access to open campaigns'], []],

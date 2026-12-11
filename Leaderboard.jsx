@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { Trophy, Crown, BadgeCheck } from 'lucide-react';
-import { useStore, mySubs } from '../../store/store';
-import { LEADERBOARD, CLIPPERS } from '../../data/seed';
-import { Avatar, Badge, PageHead, Segmented, cx } from '../../components/ui';
-import { inr, compact } from '../../lib/format';
+import { useStore, mySubs } from './store';
+import { LEADERBOARD, CLIPPERS } from './seed';
+import { Avatar, Badge, PageHead, Segmented, cx } from './ui';
+import { inr, compact } from './format';
 
 export const TierBadge = ({ tier }) => tier === 'premium' ? <Badge tone="amber" icon={Crown}>Premium</Badge> : tier === 'verified' ? <Badge tone="blue" icon={BadgeCheck}>Verified</Badge> : <Badge>Beginner</Badge>;
 

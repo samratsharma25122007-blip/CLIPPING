@@ -1,11 +1,11 @@
 import { useMemo, useState } from 'react';
 import { Search, SlidersHorizontal, Wallet, Clock, Eye, FolderOpen, CheckCircle2, IndianRupee, X, ShieldCheck, Check, Lock } from 'lucide-react';
-import { useStore, eligibility, mySubs, campaignById } from '../../store/store';
-import { CampaignCard, creatorOf } from '../../components/CampaignCard';
-import { Button, Chips, Empty, Modal, Toggle, cx, Avatar } from '../../components/ui';
-import { CATEGORIES, PLATFORMS, LANGUAGES, COUNTRIES, CREATOR_TYPES } from '../../config/platform';
-import { inr, compact } from '../../lib/format';
-import { remainingBudget } from '../../lib/economics';
+import { useStore, eligibility, mySubs, campaignById } from './store';
+import { CampaignCard, creatorOf } from './CampaignCard';
+import { Button, Chips, Empty, Modal, Toggle, cx, Avatar } from './ui';
+import { CATEGORIES, PLATFORMS, LANGUAGES, COUNTRIES, CREATOR_TYPES } from './platform';
+import { inr, compact } from './format';
+import { remainingBudget } from './economics';
 
 export function ClipperMetrics() {
   const { s } = useStore();

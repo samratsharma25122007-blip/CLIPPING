@@ -1,6 +1,6 @@
 /** Reelay palette: Midnight Blue + Electric Blue */
 export default {
-  content: ['./index.html', './src/**/*.{js,jsx}'],
+  content: ['./index.html', './*.{js,jsx}'],
   theme: {
     extend: {
       colors: {

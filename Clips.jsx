@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { Upload, Film, CheckCircle2, AlertTriangle, XCircle, Loader2, ShieldCheck, Sparkles, Clock, Eye, BadgeCheck, Send, Hourglass, Ban } from 'lucide-react';
-import { useStore, campaignById } from '../store/store';
-import { runVerification, VERIFY_LABEL } from '../lib/verification';
-import { videoFrame, thumb } from '../lib/art';
+import { useStore, campaignById } from './store';
+import { runVerification, VERIFY_LABEL } from './verification';
+import { videoFrame, thumb } from './art';
 import { Badge, Button, Field, Modal, SimNote, cx } from './ui';
 
 export function VerificationReport({ v, compact }) {

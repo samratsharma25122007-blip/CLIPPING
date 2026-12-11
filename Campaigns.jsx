@@ -1,10 +1,10 @@
 import { useState } from 'react';
 import { PlusCircle, Pause, Play, Pencil, Trash2, Eye, FolderOpen } from 'lucide-react';
-import { useStore, myCampaigns, subsForCreator } from '../../store/store';
-import { CampaignStatus } from '../../components/CampaignCard';
-import { Button, Empty, PageHead, Progress, Segmented } from '../../components/ui';
-import { inr, compact, daysLeft, pct } from '../../lib/format';
-import { remainingBudget } from '../../lib/economics';
+import { useStore, myCampaigns, subsForCreator } from './store';
+import { CampaignStatus } from './CampaignCard';
+import { Button, Empty, PageHead, Progress, Segmented } from './ui';
+import { inr, compact, daysLeft, pct } from './format';
+import { remainingBudget } from './economics';
 
 export default function CreatorCampaigns() {
   const { s, go, do: act, toast } = useStore();

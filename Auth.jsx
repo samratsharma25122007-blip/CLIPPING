@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { Clapperboard, Scissors, ArrowRight, Check, ArrowLeft } from 'lucide-react';
-import { useStore } from '../store/store';
-import { Logo } from '../components/Layout';
-import { Button, Field, Segmented, SimNote, cx } from '../components/ui';
-import { DEMO_ACCOUNTS } from '../config/platform';
+import { useStore } from './store';
+import { Logo } from './Layout';
+import { Button, Field, Segmented, SimNote, cx } from './ui';
+import { DEMO_ACCOUNTS } from './platform';
 
 export function Auth() {
   const { s, go, do: act } = useStore();

@@ -1,10 +1,10 @@
 import { useState } from 'react';
 import { Upload, Download, Send, Eye, BadgeCheck, Loader2, MessageSquare, Film, Check, Link2 } from 'lucide-react';
-import { useStore, mySubs, campaignById } from '../../store/store';
-import { UploadClipModal, StageBadge, Pipeline, VerificationReport, VerifyBadge } from '../../components/Clips';
-import { Badge, Button, Empty, Field, Modal, PageHead, PlatformIcon, Segmented, SimNote, cx } from '../../components/ui';
-import { inr, num, fmtDate, compact } from '../../lib/format';
-import { earningsFor } from '../../lib/economics';
+import { useStore, mySubs, campaignById } from './store';
+import { UploadClipModal, StageBadge, Pipeline, VerificationReport, VerifyBadge } from './Clips';
+import { Badge, Button, Empty, Field, Modal, PageHead, PlatformIcon, Segmented, SimNote, cx } from './ui';
+import { inr, num, fmtDate, compact } from './format';
+import { earningsFor } from './economics';
 
 const validUrl = (u, p) => p === 'Instagram' ? /^https?:\/\/(www\.)?instagram\.com\/(reel|p)\/[\w-]+/i.test(u) : /^https?:\/\/(www\.)?(youtube\.com\/(shorts\/|watch\?v=)|youtu\.be\/)[\w-]+/i.test(u);
 

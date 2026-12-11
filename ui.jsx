@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { X, CheckCircle2, AlertTriangle, Info } from 'lucide-react';
-import { useStore } from '../store/store';
+import { useStore } from './store';
 
 export const cx = (...a) => a.filter(Boolean).join(' ');
 

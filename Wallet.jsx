@@ -1,10 +1,10 @@
 import { useState } from 'react';
 import { Wallet as WalletIcon, IndianRupee, Lock, PiggyBank, Plus, RotateCcw, ArrowDownLeft, Loader2, CheckCircle2 } from 'lucide-react';
-import { useStore, myCampaigns } from '../../store/store';
-import { CampaignStatus } from '../../components/CampaignCard';
-import { Button, Field, Modal, PageHead, Segmented, SimNote, Stat, cx } from '../../components/ui';
-import { inr, fmtDate } from '../../lib/format';
-import { PLATFORM } from '../../config/platform';
+import { useStore, myCampaigns } from './store';
+import { CampaignStatus } from './CampaignCard';
+import { Button, Field, Modal, PageHead, Segmented, SimNote, Stat, cx } from './ui';
+import { inr, fmtDate } from './format';
+import { PLATFORM } from './platform';
 
 function TopUp({ onClose }) {
   const { do: act, toast } = useStore();

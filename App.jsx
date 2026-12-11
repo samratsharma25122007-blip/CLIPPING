@@ -1,24 +1,24 @@
 import { useEffect } from 'react';
-import { useStore } from './store/store';
-import { AppShell, JourneyPanel } from './components/Layout';
-import { Toasts } from './components/ui';
-import Landing from './pages/Landing';
-import { Auth, RoleSelect } from './pages/Auth';
-import Marketplace from './pages/clipper/Marketplace';
-import MyCampaigns from './pages/clipper/MyCampaigns';
-import Submissions from './pages/clipper/Submissions';
-import Earnings from './pages/clipper/Earnings';
-import Leaderboard from './pages/clipper/Leaderboard';
-import Premium from './pages/clipper/Premium';
-import Overview from './pages/creator/Overview';
-import CreatorCampaigns from './pages/creator/Campaigns';
-import CreateCampaign from './pages/creator/CreateCampaign';
-import Review from './pages/creator/Review';
-import Analytics from './pages/creator/Analytics';
-import CreatorWallet from './pages/creator/Wallet';
-import CampaignDetail from './pages/shared/CampaignDetail';
-import Notifications from './pages/shared/Notifications';
-import Profile from './pages/shared/Profile';
+import { useStore } from './store';
+import { AppShell, JourneyPanel } from './Layout';
+import { Toasts } from './ui';
+import Landing from './Landing';
+import { Auth, RoleSelect } from './Auth';
+import Marketplace from './Marketplace';
+import MyCampaigns from './MyCampaigns';
+import Submissions from './Submissions';
+import Earnings from './Earnings';
+import Leaderboard from './Leaderboard';
+import Premium from './Premium';
+import Overview from './Overview';
+import CreatorCampaigns from './Campaigns';
+import CreateCampaign from './CreateCampaign';
+import Review from './Review';
+import Analytics from './Analytics';
+import CreatorWallet from './Wallet';
+import CampaignDetail from './CampaignDetail';
+import Notifications from './Notifications';
+import Profile from './Profile';
 
 const ROUTES = {
   clipper: { marketplace: Marketplace, mycampaigns: MyCampaigns, submissions: Submissions, earnings: Earnings, leaderboard: Leaderboard, premium: Premium },

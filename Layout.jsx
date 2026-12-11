@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { Compass, FolderOpen, Film, Wallet, Trophy, Crown, UserCircle, LayoutGrid, PlusCircle, Inbox, ChartColumn, Bell, LogOut, Menu, X, RotateCcw, ListChecks, Check, ChevronRight, Info, Scissors, Clapperboard } from 'lucide-react';
-import { useStore, JOURNEY, subsForCreator } from '../store/store';
-import { CREATORS } from '../data/seed';
+import { useStore, JOURNEY, subsForCreator } from './store';
+import { CREATORS } from './seed';
 import { cx, Avatar, Modal, Button, Progress } from './ui';
-import { ago } from '../lib/format';
+import { ago } from './format';
 
 export const Logo = ({ onClick }) => (
   <button onClick={onClick} className="flex items-center gap-2 font-display font-extrabold text-lg tracking-tight">

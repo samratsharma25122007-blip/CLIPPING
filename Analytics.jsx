@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { Eye, BadgeCheck, Clock, AlertTriangle, XCircle, IndianRupee, Film, Gauge } from 'lucide-react';
-import { useStore, myCampaigns, campaignById } from '../../store/store';
-import { AreaChart, BarRows, StackBar } from '../../components/Charts';
+import { useStore, myCampaigns, campaignById } from './store';
+import { AreaChart, BarRows, StackBar } from './Charts';
 import { clipperOf, verifiedViewsOf, publishedCount } from './Overview';
-import { Avatar, PageHead, SimNote, Stat, PlatformIcon, cx } from '../../components/ui';
-import { seedViewSeries } from '../../data/seed';
-import { inr, compact, fmtShort, num, DAY } from '../../lib/format';
+import { Avatar, PageHead, SimNote, Stat, PlatformIcon, cx } from './ui';
+import { seedViewSeries } from './seed';
+import { inr, compact, fmtShort, num, DAY } from './format';
 
 export default function Analytics() {
   const { s } = useStore();

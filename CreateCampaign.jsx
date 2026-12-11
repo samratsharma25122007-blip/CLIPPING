@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { Check, ChevronLeft, ChevronRight, Upload, Film, Folder, FolderPlus, Trash2, Sparkles, Type, Hash, Ban, Link2, FileText, Monitor, CreditCard, Smartphone, Landmark, Wallet, Loader2, CheckCircle2, Users, Calculator, Pencil, Info, Scissors, Image as ImageIcon } from 'lucide-react';
-import { useStore, campaignById } from '../../store/store';
-import { Button, Chips, Field, SimNote, Toggle, cx, Badge } from '../../components/ui';
-import { CATEGORIES, PLATFORMS, LANGUAGES, COUNTRIES, PAGE_NICHES, EDIT_STYLES, OBJECTIVES, PLATFORM, CREATOR_TYPES } from '../../config/platform';
-import { campaignEconomics, fundingBreakdown } from '../../lib/economics';
-import { inr, num, compact, uid } from '../../lib/format';
-import { thumb, videoFrame } from '../../lib/art';
+import { useStore, campaignById } from './store';
+import { Button, Chips, Field, SimNote, Toggle, cx, Badge } from './ui';
+import { CATEGORIES, PLATFORMS, LANGUAGES, COUNTRIES, PAGE_NICHES, EDIT_STYLES, OBJECTIVES, PLATFORM, CREATOR_TYPES } from './platform';
+import { campaignEconomics, fundingBreakdown } from './economics';
+import { inr, num, compact, uid } from './format';
+import { thumb, videoFrame } from './art';
 
 const STEPS = ['Campaign info', 'Source footage', 'Editing specs', 'Clipper preferences', 'Budget and CPM', 'Review and fund'];
 

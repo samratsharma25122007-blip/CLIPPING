@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { compact } from '../lib/format';
+import { compact } from './format';
 
 function useWidth() {
   const ref = useRef(null); const [w, setW] = useState(600);

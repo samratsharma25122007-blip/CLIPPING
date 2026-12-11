@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { Link2, CheckCircle2, ShieldCheck, Clock, Plug } from 'lucide-react';
-import { useStore } from '../../store/store';
-import { CREATORS } from '../../data/seed';
-import { TierBadge } from '../clipper/Leaderboard';
-import { Avatar, Badge, Button, Chips, Field, Modal, PageHead, PlatformIcon, SimNote, Toggle } from '../../components/ui';
-import { LANGUAGES, PAGE_NICHES, PLATFORMS, COUNTRIES } from '../../config/platform';
-import { num } from '../../lib/format';
+import { useStore } from './store';
+import { CREATORS } from './seed';
+import { TierBadge } from './Leaderboard';
+import { Avatar, Badge, Button, Chips, Field, Modal, PageHead, PlatformIcon, SimNote, Toggle } from './ui';
+import { LANGUAGES, PAGE_NICHES, PLATFORMS, COUNTRIES } from './platform';
+import { num } from './format';
 
 function Social({ social, onSave }) {
   const [open, setOpen] = useState(null);

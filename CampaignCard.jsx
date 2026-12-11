@@ -1,7 +1,7 @@
 import { Crown, Clock, Eye, Lock, Sparkles, ArrowRight, CheckCircle2 } from 'lucide-react';
-import { CREATORS } from '../data/seed';
-import { inr, compact, daysLeft, pct } from '../lib/format';
-import { remainingBudget } from '../lib/economics';
+import { CREATORS } from './seed';
+import { inr, compact, daysLeft, pct } from './format';
+import { remainingBudget } from './economics';
 import { Avatar, Badge, Button, Platforms, Progress, cx } from './ui';
 
 export const creatorOf = (c) => CREATORS[c.creatorId] || CREATORS.cr_me;

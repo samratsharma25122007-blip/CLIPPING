@@ -1,8 +1,8 @@
 import { FolderOpen, Upload, Compass } from 'lucide-react';
-import { useStore, campaignById, mySubs } from '../../store/store';
-import { CampaignStatus, creatorOf } from '../../components/CampaignCard';
-import { Avatar, Button, Empty, PageHead, Progress } from '../../components/ui';
-import { inr, daysLeft, pct } from '../../lib/format';
+import { useStore, campaignById, mySubs } from './store';
+import { CampaignStatus, creatorOf } from './CampaignCard';
+import { Avatar, Button, Empty, PageHead, Progress } from './ui';
+import { inr, daysLeft, pct } from './format';
 
 export default function MyCampaigns() {
   const { s, go } = useStore();

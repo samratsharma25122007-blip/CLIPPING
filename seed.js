@@ -2,9 +2,9 @@
  * Simulated backend data. Every person, campaign and number here is fictional.
  * In production these come from the API; the shapes are the suggested models.
  */
-import { DAY } from '../lib/format';
-import { avatar, thumb } from '../lib/art';
-import { fundingBreakdown } from '../lib/economics';
+import { DAY } from './format';
+import { avatar, thumb } from './art';
+import { fundingBreakdown } from './economics';
 
 const now = Date.now();
 

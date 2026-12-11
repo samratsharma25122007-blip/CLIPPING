@@ -1,10 +1,10 @@
 import { useState } from 'react';
 import { Wallet, Clock, IndianRupee, ArrowUpRight, Landmark, Smartphone, Loader2, CheckCircle2, Pencil, Eye } from 'lucide-react';
-import { useStore, mySubs, campaignById } from '../../store/store';
-import { Button, Field, Modal, PageHead, Segmented, SimNote, Stat, cx, PlatformIcon } from '../../components/ui';
-import { AreaChart, BarRows, StackBar } from '../../components/Charts';
-import { inr, num, fmtDate, compact, fmtShort, DAY } from '../../lib/format';
-import { PLATFORM } from '../../config/platform';
+import { useStore, mySubs, campaignById } from './store';
+import { Button, Field, Modal, PageHead, Segmented, SimNote, Stat, cx, PlatformIcon } from './ui';
+import { AreaChart, BarRows, StackBar } from './Charts';
+import { inr, num, fmtDate, compact, fmtShort, DAY } from './format';
+import { PLATFORM } from './platform';
 
 function WithdrawModal({ onClose }) {
   const { s, do: act } = useStore();

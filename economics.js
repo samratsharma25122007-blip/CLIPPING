@@ -1,4 +1,4 @@
-import { PLATFORM } from '../config/platform';
+import { PLATFORM } from './platform';
 
 /** Earnings for a number of verified views at a CPM. 20,000 views @ ₹50 = ₹1,000 */
 export const earningsFor = (views, cpm) => (views / 1000) * cpm;
