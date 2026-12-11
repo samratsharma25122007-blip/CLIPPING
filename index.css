@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { color-scheme: dark; }
+  body { @apply bg-bg text-white font-sans antialiased; overflow-x: clip; }
+  h1, h2, h3, h4 { @apply font-display tracking-tight; }
+  input, select, textarea { font-size: 16px; }
+  :focus-visible { outline: 2px solid #60A5FA; outline-offset: 2px; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-thumb { background: #334155; border-radius: 8px; }
+}
+@layer components {
+  .card { @apply bg-panel border border-line rounded-2xl; }
+  .field { @apply w-full bg-bg border border-line rounded-xl px-3.5 py-2.5 text-white placeholder:text-muted/60 focus:border-accent focus:outline-none transition; }
+  .label { @apply block text-sm font-medium text-muted mb-1.5; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+/* Grid and flex children may shrink below their content width (prevents sideways overflow on phones). */
+main .grid > *, main .flex-1 { min-width: 0; }
